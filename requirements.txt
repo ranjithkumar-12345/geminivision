@@ -1,0 +1,7 @@
+cryptography<45
+google-genai
+pydantic
+pillow
+streamlit
+python-dotenv
+pytest
